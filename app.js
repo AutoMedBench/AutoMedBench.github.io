@@ -105,7 +105,6 @@
     for(const field of ['name','description','dataset','modality','anatomy','year','output','caption','id'])$('#task-'+field).textContent=task[field];
     $('#task-image').alt=task.alt+(task.output_excerpt?' Saved model output: '+task.output_excerpt:'');
     if(task.image) $('#task-image').src=taskAsset(task,'poster')||task.image; else $('#task-image').removeAttribute('src');
-    if(report) $('#task-caption').textContent = 'Illustration of findings in the report excerpt';
     renderRunCredit(task);
     const [datasetLabel,datasetUrl]=datasetSources[task.id];
     $('#task-dataset-source').textContent=datasetLabel;
