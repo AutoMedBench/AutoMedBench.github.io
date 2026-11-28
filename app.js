@@ -89,37 +89,28 @@
     if(!task)return;
     taskIndex=index;
     const report = task.id === '006_Rep_CXP';
-    const article = $('#report-figure'), standard = $('.task-default');
-    article.hidden = !report;
-    standard.hidden = report || !task.image;
-    const frame = $('.task-image-frame'), controls = $('.task-playback');
-    frame.hidden = !task.image; controls.hidden = !task.animation;
+    $('#report-figure').hidden = !report;
+    $('.task-playback').hidden = !task.animation;
+    $('#task-example-label').hidden = report;
     if (report) {
-      const caption = article.querySelector('figcaption');
-      caption.before(frame);
-      caption.append(controls);
-      $('#report-case').textContent = '';
       const findings = task.output_excerpt.split(/(?:^|\s)\d+\.\s+/).filter(Boolean);
       $('#report-lines').replaceChildren(...findings.map(text => {
         const line = document.createElement('li');
         line.textContent = text;
         return line;
       }));
-    } else if (!standard.contains(frame)) {
-      standard.prepend(frame);
-      $('.task-image-caption').append(controls);
     }
     $$('[data-task]').forEach((button,i)=>{button.setAttribute('aria-selected',String(i===index));button.tabIndex=i===index?0:-1;});
     $('#task-panel').setAttribute('aria-labelledby',`task-tab-${index}`);
     for(const field of ['name','description','dataset','modality','anatomy','year','output','caption','id'])$('#task-'+field).textContent=task[field];
     $('#task-image').alt=task.alt+(task.output_excerpt?' Saved model output: '+task.output_excerpt:'');
     if(task.image) $('#task-image').src=taskAsset(task,'poster')||task.image; else $('#task-image').removeAttribute('src');
-    $('.task-image-frame').classList.toggle('task-portrait',narrowTasks.matches&&Boolean(task.mobile_animation));
+    if(report) $('#task-caption').textContent = 'Illustration of findings in the report excerpt';
     renderRunCredit(task);
     const [datasetLabel,datasetUrl]=datasetSources[task.id];
     $('#task-dataset-source').textContent=datasetLabel;
     $('#task-dataset-source').href=datasetUrl;
-    $('#task-transcript').hidden=!(task.practiceAnswer || task.output_excerpt);
+    $('#task-transcript').hidden=report || !(task.practiceAnswer || task.output_excerpt);
     $('#task-transcript').textContent=task.practiceAnswer?'Answer: '+task.practiceAnswer:task.output_excerpt?'Saved output: '+task.output_excerpt:'';
     playbackState(false);
     if(!taskPaused)playTask();

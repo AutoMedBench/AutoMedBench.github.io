@@ -20,7 +20,8 @@
 #task-panel{min-width:0}
 .task-image-frame{height:auto;aspect-ratio:800/520;background:#000;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:3px}
 #task-image{display:block;width:100%;height:100%;object-fit:contain}
-.task-image-frame.task-portrait{aspect-ratio:480/640}
+.task-default{margin:0}
+@media(max-width:600px){.task-image-frame{aspect-ratio:1}}
 .task-image-caption{display:flex;justify-content:space-between;gap:12px;margin-top:9px;color:var(--muted);font-size:14px;line-height:1.5}
 .task-image-caption span:last-child{white-space:nowrap}
 .task-playback{display:flex;align-items:center;gap:16px;flex-shrink:0;font-size:14px}
