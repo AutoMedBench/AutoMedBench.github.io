@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" role="img" aria-labelledby="title desc">
+<title id="title">Illustration of the report excerpt</title>
+<desc id="desc">A frontal chest diagram marks the left lower lobe and the pleural space at the left lung base.</desc>
+<rect width="760" height="460" fill="#10191c"/>
+<g fill="#294046" stroke="#91abb0" stroke-width="3">
+<path d="M255 83 Q214 75 176 133 Q125 213 119 339 Q121 365 150 354 Q193 331 229 322 Q255 318 259 269 L267 125 Q269 92 255 83Z"/>
+<path d="M297 83 Q337 74 374 135 Q419 216 427 339 Q426 363 404 355 Q365 339 328 328 Q310 322 317 301 Q331 271 300 236 Q286 216 285 190 L282 119 Q281 93 297 83Z"/>
+</g>
+<path d="M274 53v101m0-5-32 35m32-35 35 38" fill="none" stroke="#a3b5b7" stroke-width="8" stroke-linecap="round"/>
+<path d="M341 259q26-19 54 2l15 55q-39-19-74-8z" fill="#90acaa"/>
+<path d="M379 328q28 5 44-12l2 34q-17 6-46-7z" fill="#79c3d7"/>
+<g fill="none" stroke-width="2"><path d="M373 279h67l30-51h37" stroke="#a9c3bf"/><path d="M414 336h41l21-9h31" stroke="#79c3d7"/></g>
+<g font-family="system-ui,sans-serif" fill="#ecf4f3" font-size="23"><text x="510" y="228">Left lower lobe</text><text x="510" y="327">Pleural space</text></g>
+<text x="32" y="425" fill="#a7b9bc" font-size="18" font-family="system-ui,sans-serif">Frontal view · schematic</text></svg>
