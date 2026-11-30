@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>AutoMedBench Next</title>
+  <rect width="64" height="64" rx="14" fill="#121812"/>
+  <path d="m9 40 23 12 23-12v5L32 57 9 45Z" fill="#f4f7ef"/>
+  <path d="m9 30 23 12 23-12v5L32 47 9 35Z" fill="#f4f7ef"/>
+  <path fill="#9ed93b" fill-rule="evenodd" d="M32 7 56 20 32 33 8 20Zm0 8-9 5 9 5 9-5Z"/>
+</svg>
